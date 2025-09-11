@@ -114,8 +114,8 @@ nav {
     font-size: 2.3em;
 }
 
-.herosection br p {
-    font-size: 1.8em;
+.herosection p {
+    font-size: 0.7em;
 }
 
 .imginfo {
@@ -389,6 +389,7 @@ nav {
     header {
         width: 392px;
         position: fixed;
+        border: none;
     }
     .body{
         width: 100px  ;
@@ -402,6 +403,9 @@ nav {
         flex-direction: column;
         padding: 130px 150px;
         width: 100%;
+    }
+    .heroimage p{
+
     }
 
     .herosection {
