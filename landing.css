@@ -387,8 +387,11 @@ nav {
 
 @media(max-width:1007px) {
     header {
-        width: 480px;
+        width: 392px;
         position: fixed;
+    }
+    .body{
+        width: 100px  ;
     }
 
     .menu-list {
@@ -397,6 +400,8 @@ nav {
 
     .heroimage {
         flex-direction: column;
+        padding: 130px 150px;
+        width: 100%;
     }
 
     .herosection {
@@ -409,6 +414,7 @@ nav {
 
     .aboutimage {
         padding-bottom: 30px;
+        width: 400px;
     }
 
     .fa-bars-staggered {
