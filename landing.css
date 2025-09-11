@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -6,13 +6,16 @@
     list-style-type: none;
     font-family: 'Syne', sans-serif;
 }
+
 html {
     scroll-behavior: smooth;
 }
-body{
+
+body {
     scroll-behavior: smooth;
 }
-header{
+
+header {
     padding: 30px 80px;
     /* background-color: #3D2C5F; */
     /* border: 2px solid black; */
@@ -25,46 +28,55 @@ header{
     width: 100%;
     box-shadow: 0px 0px 2px white;
 }
-@keyframes ball{
-    0%{
+
+@keyframes ball {
+    0% {
         top: -100px;
     }
-    100%{
+
+    100% {
         top: 0;
     }
 }
-nav{
+
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin: auto;
 }
-.logo{
+
+.logo {
     color: white;
     font-size: 1.1em;
     font-weight: 900;
     padding: 10px;
 }
-.nav-list{
+
+.nav-list {
     display: flex;
     gap: 1.1em;
 }
-.menu-list{
+
+.menu-list {
     display: flex;
     align-items: center;
     gap: 4em;
     list-style-type: none;
 }
-.menu-list :hover{
+
+.menu-list :hover {
     color: #B69CE8;
 }
-.menu-list li a{
+
+.menu-list li a {
     text-decoration: none;
     color: white;
     font-size: 1.1em;
     font-weight: 900;
 }
-.heroimage{
+
+.heroimage {
     display: flex;
     padding: 130px 150px;
     align-items: center;
@@ -72,17 +84,20 @@ nav{
     justify-content: space-between;
     background-color: #3D2C5F;
 }
-.line{
+
+.line {
     width: 70%;
-    height: 4px;    
+    height: 4px;
     background-color: #f3f3f3;
 }
-.Hero-img{
+
+.Hero-img {
     width: 400px;
     height: 450px;
     object-fit: contain;
     animation: Hero 4s ease-in-out infinite;
 }
+
 /* @keyframes Hero{
     0%{
         transform: translateY(0%);
@@ -94,17 +109,20 @@ nav{
         transform: translateY(0%);
     }
 } */
-.herosection{
+.herosection {
     color: white;
     font-size: 2.3em;
 }
-.herosection br p{
+
+.herosection br p {
     font-size: 1.8em;
 }
-.imginfo{
+
+.imginfo {
     background-color: #3D2C5F;
 }
-.info{
+
+.info {
     align-items: center;
     justify-content: center;
     display: flex;
@@ -112,54 +130,66 @@ nav{
     color: white;
     object-fit: contain;
 }
-.about{
+
+.about {
     display: flex;
     padding: 70px 150px;
     align-items: center;
     justify-content: space-between;
     /* background-color: #3D2C5F; */
 }
-.aboutimage{
+
+.aboutimage {
     width: 400px;
     height: 450px;
     object-fit: contain;
 }
-.aboutme h3{
+
+.aboutme h3 {
     color: white;
     font-size: 1.2em;
 }
-.aboutme hr{
+
+.aboutme hr {
     background-color: white;
     height: 4px;
     border: none;
     width: 90px;
 }
-.aboutme p{
+
+.aboutme p {
     color: white;
     font-size: .9em;
     object-fit: contain;
 }
-.myinfobutton{
-  padding: 19px 25px;
-  border-radius: 10px;
-  border: none;
-  font-size: 1.2em;
-  font-weight: 700;
-  background-color: white;
-  transition: all 1s ease;
+
+.myinfobutton {
+    padding: 19px 25px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.2em;
+    font-weight: 700;
+    background-color: white;
+    transition: all 1s ease;
 }
 
-.myinfobutton:hover{
-  letter-spacing: 2px;
-  background-color: hsl(261deg 80% 48%);
+.fa-bars-staggered {
+    display: none;
 }
-.skill-1 h3{
+
+.myinfobutton:hover {
+    letter-spacing: 2px;
+    background-color: hsl(261deg 80% 48%);
+}
+
+.skill-1 h3 {
     color: white;
     font-size: 1em;
     font-weight: 400;
     padding: 2px 50px;
 }
-.skill-2{
+
+.skill-2 {
     display: flex;
     gap: 4em;
     padding: 10px 50px;
@@ -167,32 +197,40 @@ nav{
     font-size: 0.9em;
     flex-wrap: wrap;
 }
-.html{
+
+.html {
     width: 50px;
 }
-.css{
+
+.css {
     width: 50px;
 }
-.java{
+
+.java {
     width: 50px;
 }
-.react{
+
+.react {
     width: 50px;
 }
-.git{
+
+.git {
     width: 50px;
 }
-.what{
+
+.what {
     background-color: #4c3776;
     height: 45em;
 }
-.know{
+
+.know {
     display: flex;
     justify-content: space-between;
     padding: 10px 150px;
     color: #f3f3f3;
 }
-.offer{
+
+.offer {
     align-items: center;
     justify-content: center;
     display: flex;
@@ -200,39 +238,47 @@ nav{
     color: white;
     object-fit: contain;
     padding: 50px 15px;
-}    
-.fa-solid{
+}
+
+.fa-solid {
     font-size: 2.1em;
     color: #9f75f3;
     padding: 26px 5px;
     animation: solid 4s ease-in-out infinite;
 }
-@keyframes solid{
-    0%{
+
+@keyframes solid {
+    0% {
         transform: translateY(0%);
     }
-    50%{
+
+    50% {
         transform: translateY(-1.5rem);
     }
-    100%{
+
+    100% {
         transform: translateY(0%);
     }
 }
-.what h3{
+
+.what h3 {
     color: #f3f3f3;
     font-weight: 900;
     font-size: 1.3em;
     object-fit: contain;
 }
-.what p{
+
+.what p {
     font-size: .9em;
     font-weight: 500;
 }
-.contact{
+
+.contact {
     background-color: #3D2C5F;
     height: 36em;
 }
-.contactme h2{
+
+.contactme h2 {
     color: white;
     align-items: center;
     justify-content: center;
@@ -242,7 +288,31 @@ nav{
     padding: 60px 15px;
     font-weight: 900;
 }
-.barb{
+
+.myinfobutton-1 {
+    padding: 19px 25px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.2em;
+    font-weight: 700;
+    background-color: white;
+    transition: all 1s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.myinfobutton-1:hover {
+    letter-spacing: 2px;
+    background-color: hsl(261deg 80% 48%);
+}
+
+.dart {
+    display: flex;
+    justify-content: center;
+}
+
+.barb {
     padding: 70px 80px;
     background-color: #4c3776;
     margin: auto;
@@ -251,27 +321,31 @@ nav{
     align-items: center;
     justify-content: space-between;
 }
-.form1{
+
+.form1 {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: .4em;
 }
-.form1 input{
+
+.form1 input {
     background-color: #4c3776;
     border: none;
     width: 246px;
     height: 60px;
     padding: 20px 20px;
     font-size: 1.2em;
-    object-fit: contain;    
+    object-fit: contain;
 }
-.form2{
+
+.form2 {
     display: flex;
     align-items: center;
     justify-content: center;
 }
-.form2 input{
+
+.form2 input {
     width: 500px;
     height: 250px;
     background-color: #4c3776;
@@ -280,7 +354,8 @@ nav{
     font-size: 1.2em;
     object-fit: contain;
 }
-.foot-list ul{
+
+.foot-list ul {
     display: flex;
     align-items: center;
     font-size: 1.2em;
@@ -288,91 +363,116 @@ nav{
     color: white;
     font-weight: 900;
 }
-.foot-list :hover{
+
+.foot-list :hover {
     color: #B69CE8;
 }
-.foot-list li a{
+
+.foot-list li a {
     text-decoration: none;
     color: white;
 }
-.foot-dev{
+
+.foot-dev {
     color: white;
     font-size: 1.3em;
     font-weight: 900;
 }
-.footer-back marquee{
+
+.footer-back marquee {
     color: white;
     font-size: 1em;
     font-weight: 500;
 }
-@media(max-width:1007px){
-    header{
+
+@media(max-width:1007px) {
+    header {
         width: 480px;
         position: fixed;
     }
-    .menu-list{
+
+    .menu-list {
         display: none;
     }
-    .heroimage{
+
+    .heroimage {
         flex-direction: column;
     }
-    .herosection{
+
+    .herosection {
         padding-bottom: 50px;
     }
-    .about{
+
+    .about {
         flex-direction: column;
     }
-    .aboutimage{
+
+    .aboutimage {
         padding-bottom: 30px;
     }
-    .know{
+
+    .fa-bars-staggered {
+        display: none;
+        /* padding-right: 50px; */
+    }
+
+    .know {
         flex-direction: column;
         width: 1em;
         height: .5em;
         justify-content: space-around;
         padding: 2px 20px;
     }
-    .whatiknow{
+
+    .whatiknow {
         width: 300px;
         height: 500px;
     }
-    .fa-solid{
+
+    .fa-solid {
         padding: 10px;
     }
-    .offer{
+
+    .offer {
         padding: 10px;
     }
-    .web{
+
+    .web {
         width: 300px;
     }
-    .form1 input{
-    border: none;
-    width: 157px;
-    height: 50px;
-    padding: 10px 10px;
-    font-size: 0.95em;
-    object-fit: contain; 
-    }  
-    .form2 input{
-    width: 330px;
-    height: 220px;
-    border: none;
-    padding: 20px 20px;
-    font-size: 1.2em;
-    object-fit: contain;
+
+    .form1 input {
+        border: none;
+        width: 157px;
+        height: 50px;
+        padding: 10px 10px;
+        font-size: 0.95em;
+        object-fit: contain;
     }
-    .barb{
+
+    .form2 input {
+        width: 330px;
+        height: 220px;
+        border: none;
+        padding: 20px 20px;
+        font-size: 1.2em;
+        object-fit: contain;
+    }
+
+    .barb {
         flex-wrap: wrap;
-    } 
-    .foot-list ul{
-    display: flex;
-    align-items: center;
-    font-size: 0.9em;
-    gap: 1em;
-    color: white;
-    font-weight: 400;
     }
-    .foot-dev{
+
+    .foot-list ul {
+        display: flex;
+        align-items: center;
+        font-size: 0.9em;
+        gap: 1em;
+        color: white;
+        font-weight: 400;
+    }
+
+    .foot-dev {
         font-size: 1.2em;
     }
 }
